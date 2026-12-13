@@ -10,9 +10,8 @@
       <ul>
         <li>🍥 05mtf，欢迎同类贴贴🥰</li>
         <li>🎓 机器人工程</li>
-        <li>🌱 按计划自学中</li>
-        <li>🧠 热爱神经科学 &amp; 天文学</li>
-        <li>💡 计划完成“基于肌电意图驱动的手部运动控制系统”</li>
+        <li>📖 按计划自学中</li>
+        <li>🌱 热爱神经科学、天文学</li>
       </ul>
     </td>
     <td>
@@ -28,3 +27,9 @@
   &emsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xiancai27&show_icons=true&title_color=9f57f9&icon_color=ff66c4&text_color=333333&bg_color=ffffff" height="165"/>
 </p>
+
+---      
+## 📝 Project Plan
+<ul>
+  <li>🧠 基于肌电意图驱动的手部运动控制系统 </li>
+</ul>
