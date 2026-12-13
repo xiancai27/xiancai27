@@ -3,7 +3,7 @@
 欢迎来到我的 GitHub 主页！✨
 
 ---
-## 🐱 About Me
+## 🐱 Self-Introduce
 <table>
   <tr>
     <td valign="top">
@@ -21,13 +21,13 @@
 </table>
 
 ---      
-## 📝 Project Plan
+## 📝 Plan
 <ul>
   <li>🧠 基于肌电意图驱动的手部运动控制系统 </li>
 </ul>
 
 ---
-## 📊 Project Statistics
+## 📊 Statistics
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=xiancai27&show_icons=true&title_color=9f57f9&icon_color=ff66c4&text_color=333333&bg_color=ffffff" height="165"/>
   &emsp;
