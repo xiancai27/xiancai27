@@ -21,6 +21,8 @@
   </tr>
 </table>
 
+---
+## 📊 Project Statistics
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=xiancai27&show_icons=true&title_color=9f57f9&icon_color=ff66c4&text_color=333333&bg_color=ffffff" height="165"/>
   &emsp;
